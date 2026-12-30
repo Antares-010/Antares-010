@@ -1,6 +1,6 @@
 # Hi, I'm Le Hoai Duc
 
-I am a passionate **Backend Developer** and **AI Engineer** focused on building scalable backend architectures, intelligent agents, and practical AI-powered applications. I enjoy solving complex engineering problems and turning ideas into production-ready systems. Let's connect and build something great together!
+I'm an IT student working toward becoming a **Backend Developer** and **AI Engineer**. I'm currently learning how to build reliable backend services and exploring practical AI applications through personal and academic projects. Always happy to learn, share, and connect!
 
 ## 🔧 Tech Stack
 
